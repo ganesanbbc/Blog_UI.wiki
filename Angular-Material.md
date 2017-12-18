@@ -1,12 +1,12 @@
 
 
-**Install**
+**Install Angular Material**
 * npm install --save @angular/material @angular/cdk <br/>
 * npm install --save @angular/animations<br/>
 
 _**Reference**: https://material.angular.io/_
 
-
+**Git Commands**
 * git init<br/>
 * git remote add origin https://github.com/cubeton/mynewrepository.git<br/>
 * git status
