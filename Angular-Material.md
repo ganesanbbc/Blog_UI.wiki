@@ -1,8 +1,10 @@
-https://material.angular.io/
+
 
 **Install**
-npm install --save @angular/material @angular/cdk <br/>
-npm install --save @angular/animations<br/>
+* npm install --save @angular/material @angular/cdk <br/>
+* npm install --save @angular/animations<br/>
+
+_**Reference**: https://material.angular.io/_
 
 
 * git init<br/>
